@@ -10,29 +10,32 @@
 | Class Name | GameQRCode |
 | ------- | ----------- |
 | __Responsibilities__ | __Collaborators__ | 
-|  ... | ........... |
+|  ... | ...... |
 
 | Class Name | PlayerQRCode |
 | ------- | ----------- |
 | __Responsibilities__ | __Collaborators__ | 
-|  ... | ........... |
+|  ... | ...... |
 
 | Class Name | PlayerProfile |
 | ------- | ----------- |
 | __Responsibilities__ | __Collaborators__ |
-|  ... | ........... |
+|  ... | ...... |
 
 | Class Name | Map |
 | ------- | ----------- |
 | __Responsibilities__ | __Collaborators__ | 
-|  ... | ........... |
+| Show nearby QR codes | GameQRCode |
+| Search for nearby QR codes by geolocations | Geolocation |
+| Record geolocations of QR codes that players uploaded | Player |
+
 
 | Class Name | Owner |
 | ------- | ----------- |
 | __Responsibilities__ | __Collaborators__ | 
 |  Delete bad QR codes | GameQRCode |
 |  Delete players | Player |
-|  See database | ... |
+|  See database | ...... |
 
 | Class Name |  |
 | ------- | ----------- |

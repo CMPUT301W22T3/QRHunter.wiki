@@ -1,19 +1,22 @@
 # Part 2 - Object-Oriented Analysis(CRC cards)
 
-| Class Name | .... |
+| Class Name | Player |
 | ------- | ----------- |
 | Responsibilities | Collaborators | 
 |  ... | ........... |
 
-| Class Name | .... |
+| Class Name | GameQRCode |
 | ------- | ----------- |
 | Responsibilities | Collaborators | 
 |  ... | ........... |
 
-| Class Name | .... |
+| Class Name | PlayerQRCode |
 | ------- | ----------- |
 | Responsibilities | Collaborators | 
 |  ... | ........... |
 
-
+| Class Name | PlayerProfile |
+| ------- | ----------- |
+| Responsibilities | Collaborators | 
+|  ... | ........... |
 

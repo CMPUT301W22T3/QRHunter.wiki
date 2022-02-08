@@ -62,4 +62,5 @@
 | US 09.01.01  | As an owner, I don’t want to store big images online. | 6 | medium |
 | US 09.02.01  | As an owner, I want to be able to delete QR codes that are bad or malicious. | 6 | medium |
 | US 07.03.01  | As an owner, I want to be able to delete players.  | 4 | medium |   
+
 (Question: How to identify bad or malicious QR codes?)

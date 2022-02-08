@@ -2,19 +2,19 @@
 
 | Class Name | Player |
 | ------- | ----------- |
-| Responsibilities | Collaborators | 
+| __Responsibilities__ | __Collaborators__ | 
 |  Add QR codes | GameQRCode |
 |  Remove QR codes | PlayerQRCode |
 
 
 | Class Name | GameQRCode |
 | ------- | ----------- |
-| Responsibilities | Collaborators | 
+| __Responsibilities__ | __Collaborators__ | 
 |  ... | ........... |
 
 | Class Name | PlayerQRCode |
 | ------- | ----------- |
-| Responsibilities | Collaborators | 
+| __Responsibilities__ | __Collaborators__ | 
 |  ... | ........... |
 
 | Class Name | PlayerProfile |

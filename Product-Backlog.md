@@ -18,18 +18,25 @@
 | US 02.03.01  | As a player, I want to be able to browse QR codes that I own.   | 3 | low |
 | US 02.04.01  | As a player, I want to be able to browse QR codes that other players have scanned.  | 6 | medium |
 | US 02.05.01  | As a player, I want to see that other players have scanned the same QR code. | 5 | medium |
-  
+
+Note: For US 02.05.01, we need to save all QR codes in the database.
+
 ## Player QR Codes
 | User Story ID | User Story Description | Story Points | Risk Level |
 | :-------:  | ----------- | :-------: | :-------: |
 | US 03.01.01  | As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status. | 6 | medium |
 | US 03.02.01  | As a player, I want to be able to generate a QR code so that I can log in to another device with the same account.   | 6 | medium |
 
+(Question: What is the meaning of "game status"? What should "game status" include?)
+
 ## Player profile
 | User Story ID | User Story Description | Story Points | Risk Level |
 | :-------:  | ----------- | :-------: | :-------: |
 | US 04.01.01  | As a player, I want a profile with a unique username and my contact information. | 7 | medium |
 | US 04.02.01  | As a player, I do not want to log into my application using a username and password as my device can identify me.  | 7 | medium |
+
+Note: When a user creates an account, we need to check if the username is unique.
+(Question: How could a player's device identify this player without username and password?)
 
 ## Searching
 | User Story ID | User Story Description | Story Points | Risk Level |

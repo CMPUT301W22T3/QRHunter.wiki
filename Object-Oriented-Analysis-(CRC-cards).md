@@ -17,21 +17,48 @@
 | US 02.02.01  | As a player, I want to be able to comment on QR codes.  | 5 | low |
 | US 02.03.01  | As a player, I want to be able to browse QR codes that I own.   | 3 | low |
 | US 02.04.01  | As a player, I want to be able to browse QR codes that other players have scanned.  | 6 | medium |
-| US 02.05.01  | As a player, I want to see that other players have scanned the same QR code. | 5 |  medium |
+| US 02.05.01  | As a player, I want to see that other players have scanned the same QR code. | 5 | medium |
   
 ## Player QR Codes
+| User Story ID | User Story Description | Story Points | Risk Level |
+| :-------:  | ----------- | :-------: | :-------: |
+| US 03.01.01  | As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status. | 6 | medium |
+| US 03.02.01  | As a player, I want to be able to generate a QR code so that I can log in to another device with the same account.   | 6 | medium |
 
 ## Player profile
+| User Story ID | User Story Description | Story Points | Risk Level |
+| :-------:  | ----------- | :-------: | :-------: |
+| US 04.01.01  | As a player, I want a profile with a unique username and my contact information. | 7 | medium |
+| US 04.02.01  | As a player, I do not want to log into my application using a username and password as my device can identify me.  | 7 | medium |
 
 ## Searching
-
+| User Story ID | User Story Description | Story Points | Risk Level |
+| :-------:  | ----------- | :-------: | :-------: |
+| US 05.01.01  | As a player, I want to search for other players by username. | 5 | low |
+| US 05.02.01  | As a player, I want to search for nearby QR codes by using geolocation.  | 8 | high |
 ## Location
+| User Story ID | User Story Description | Story Points | Risk Level |
+| :-------:  | ----------- | :-------: | :-------: |
+| US 06.01.01  | As a player, I want to see a map of geo-locations of nearby QR codes. | 6 | low |
 
 ## Scoring
-
+| User Story ID | User Story Description | Story Points | Risk Level |
+| :-------:  | ----------- | :-------: | :-------: |
+| US 07.01.01  | As a player, I want to see game-wide high scores of all players.  | 4 | low |
+| US 07.02.01  | As a player, I want an estimate of my ranking for the highest scoring unique QR code. | 4 | low |
+| US 07.03.01  | As a player, I want an estimate of my ranking for the total number of QR codes scanned.  | 4 | low |
+| US 07.04.01  | As a player, I want an estimate of my ranking for a total sum of scores of QR codes scanned.  | 4 | low |
+(Question: What is the meaning of "estimate"?)
 ## Privacy
+| User Story ID | User Story Description | Story Points | Risk Level |
+| :-------:  | ----------- | :-------: | :-------: |
+| US 08.01.01  | As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport. | 7 | high |
+| US 08.02.01  | As a player, I want to be able to decline recording geolocation for privacy reasons. | 7 | high |
 
 ## Owner
-
-
-
+| User Story ID | User Story Description | Story Points | Risk Level |
+| :-------:  | ----------- | :-------: | :-------: |
+| US 09.01.01  | As an owner, I don’t want to store big images online. | 6 | medium |
+| US 09.02.01  | As an owner, I want to be able to delete QR codes that are bad or malicious. | 6 | medium |
+| US 07.03.01  | As an owner, I want to be able to delete players.  | 4 | medium |
+(Question: How to identify bad or malicious QR codes?)

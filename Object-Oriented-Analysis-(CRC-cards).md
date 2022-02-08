@@ -1,6 +1,6 @@
 # Part 2 - Object-Oriented Analysis(CRC cards)
 
-| Class Name: .... |
+| Class Name | .... |
 | ------- | ----------- |
 | Responsibilities | Collaborators | 
 |  ... | ........... |

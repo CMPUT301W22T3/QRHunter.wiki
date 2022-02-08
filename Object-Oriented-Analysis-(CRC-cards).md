@@ -19,24 +19,24 @@
 
 | Class Name | PlayerProfile |
 | ------- | ----------- |
-| Responsibilities | Collaborators | 
+| __Responsibilities__ | __Collaborators__ |
 |  ... | ........... |
 
 | Class Name | Map |
 | ------- | ----------- |
-| Responsibilities | Collaborators | 
+| __Responsibilities__ | __Collaborators__ | 
 |  ... | ........... |
 
 | Class Name | Owner |
 | ------- | ----------- |
-| Responsibilities | Collaborators | 
+| __Responsibilities__ | __Collaborators__ | 
 |  Delete bad QR codes | GameQRCode |
 |  Delete players | Player |
 |  See database | ... |
 
 | Class Name |  |
 | ------- | ----------- |
-| Responsibilities | Collaborators | 
+| __Responsibilities__ | __Collaborators__ |
 |  ... | ...... |
 
 

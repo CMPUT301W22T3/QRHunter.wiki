@@ -35,7 +35,7 @@ Note: For US 02.05.01, we need to save all QR codes in the database.
 | US 04.01.01  | As a player, I want a profile with a unique username and my contact information. | 7 | medium |
 | US 04.02.01  | As a player, I do not want to log into my application using a username and password as my device can identify me.  | 7 | medium |
 
-Note: When a user creates an account, we need to check if the username is unique.
+Note: When a user creates an account, we need to check if the username is unique.  
 (Question: How could a player's device identify this player without username and password?)
 
 ## Searching

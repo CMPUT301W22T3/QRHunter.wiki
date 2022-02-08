@@ -47,7 +47,8 @@
 | US 07.01.01  | As a player, I want to see game-wide high scores of all players.  | 4 | low |
 | US 07.02.01  | As a player, I want an estimate of my ranking for the highest scoring unique QR code. | 4 | low |
 | US 07.03.01  | As a player, I want an estimate of my ranking for the total number of QR codes scanned.  | 4 | low |
-| US 07.04.01  | As a player, I want an estimate of my ranking for a total sum of scores of QR codes scanned.  | 4 | low |
+| US 07.04.01  | As a player, I want an estimate of my ranking for a total sum of scores of QR codes scanned.  | 4 | low |  
+
 (Question: What is the meaning of "estimate"?)
 ## Privacy
 | User Story ID | User Story Description | Story Points | Risk Level |
@@ -60,5 +61,5 @@
 | :-------:  | ----------- | :-------: | :-------: |
 | US 09.01.01  | As an owner, I don’t want to store big images online. | 6 | medium |
 | US 09.02.01  | As an owner, I want to be able to delete QR codes that are bad or malicious. | 6 | medium |
-| US 07.03.01  | As an owner, I want to be able to delete players.  | 4 | medium |
+| US 07.03.01  | As an owner, I want to be able to delete players.  | 4 | medium |  
 (Question: How to identify bad or malicious QR codes?)

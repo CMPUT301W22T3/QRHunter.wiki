@@ -1,6 +1,6 @@
 # Welcome to the QRHunter wiki!  
 ## Team Members:  
 ## Project Part 2 Deliverables:  
-    *[Part 2 - Product Backlog](https://github.com/CMPUT301W22T3/QRHunter/wiki/Product-Backlog)
-    *[Part 2 - User Interface Mockups and Storyboard Sequences]
-    *[Part 2 - Object-Oriented Analysis]
++[Part 2 - Product Backlog](https://github.com/CMPUT301W22T3/QRHunter/wiki/Product-Backlog)
++[Part 2 - User Interface Mockups and Storyboard Sequences]
+*[Part 2 - Object-Oriented Analysis(CRC cards)]

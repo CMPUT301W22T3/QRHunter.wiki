@@ -10,6 +10,6 @@
 | Zhixuan Liu  | zhixuan1 |
 
 ## Project Part 2 Deliverables:  
-* [Part 2 - Product Backlog](https://github.com/CMPUT301W22T3/QRHunter/wiki/Part-2---Object-Oriented-Analysis-(CRC-cards))
-* [Part 2 - User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T3/QRHunter/wiki/Part-2---User-Interface-Mockups-and-Storyboard-Sequences)
-* [Part 2 - Object-Oriented Analysis (CRC cards)](https://github.com/CMPUT301W22T3/QRHunter/wiki/Part-2---Object-Oriented-Analysis-(CRC-cards))
+* [Product Backlog](https://github.com/CMPUT301W22T3/QRHunter/wiki/Part-2---Object-Oriented-Analysis-(CRC-cards))
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T3/QRHunter/wiki/Part-2---User-Interface-Mockups-and-Storyboard-Sequences)
+* [Object-Oriented Analysis (CRC cards)](https://github.com/CMPUT301W22T3/QRHunter/wiki/Object-Oriented-Analysis-(CRC-cards))

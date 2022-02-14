@@ -67,4 +67,4 @@ Note: When a user creates an account, we need to check if the username is unique
 | US 09.02.01  | As an owner, I want to be able to delete QR codes that are bad or malicious, so that I can protect the gaming experience of other players. | 6 | medium |
 | US 07.03.01  | As an owner, I want to be able to delete players, so that I can protect the gaming experience of other players.  | 4 | medium |   
 
-### Story Points Measure: 1 point for 1 hour.
+#### Story Points Measure: 1 point for 1 hour.

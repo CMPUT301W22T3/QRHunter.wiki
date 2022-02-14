@@ -57,7 +57,6 @@
 | Limited image size | GameQRCode |
 | Delete bad QR codes | GameQRCode |
 | Delete players | Player |
-| See database | ...... |
 
 | Class Name | Privacy |
 | ------- | ----------- |

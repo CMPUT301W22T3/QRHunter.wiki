@@ -52,6 +52,7 @@
 | Class Name | Owner |
 | ------- | ----------- |
 | __Responsibilities__ | __Collaborators__ | 
+| Limited image size | GameQRCode |
 | Delete bad QR codes | GameQRCode |
 | Delete players | Player |
 | See database | ...... |

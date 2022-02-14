@@ -25,7 +25,6 @@
 | US 03.01.01  | As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status. | 6 | medium |
 | US 03.02.01  | As a player, I want to be able to generate a QR code so that I can log in to another device with the same account.   | 6 | medium |
 
-(Question: What is the meaning of "game status"? What should "game status" include?)
 
 ## Player profile
 | User Story ID | User Story Description | Story Points | Risk Level |
@@ -68,4 +67,4 @@ Note: When a user creates an account, we need to check if the username is unique
 | US 09.02.01  | As an owner, I want to be able to delete QR codes that are bad or malicious, so that I can protect the gaming experience of other players. | 6 | medium |
 | US 07.03.01  | As an owner, I want to be able to delete players, so that I can protect the gaming experience of other players.  | 4 | medium |   
 
-(Question: How to identify bad or malicious QR codes?)
+### Story Points Measure: 1 point for 1 hour.

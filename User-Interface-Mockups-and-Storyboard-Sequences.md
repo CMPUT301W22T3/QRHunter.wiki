@@ -6,7 +6,7 @@
 <img width="1051" alt="input4" src="https://user-images.githubusercontent.com/77744260/153816618-7eb320e4-3a94-4dfd-9328-8ed5a5051673.png">
 <img width="1062" alt="input5" src="https://user-images.githubusercontent.com/77744260/153816628-ca5a3017-79aa-46b4-8d7e-924691c468db.png">
 <img width="1062" alt="input6" src="https://user-images.githubusercontent.com/77744260/153816706-da1eba36-5a13-4ea3-8d2d-10a2d7ec6ec2.png">
-<img width="512" alt="13" src="https://user-images.githubusercontent.com/77744260/153816649-371d15ed-3243-4ddd-8c46-0a323c090dc6.png">
+<img width="500" alt="13" src="https://user-images.githubusercontent.com/77744260/153816649-371d15ed-3243-4ddd-8c46-0a323c090dc6.png">
 
 # Story Board Use Case Flow
 <img width="918" alt="截屏2022-02-13 21 02 01" src="https://user-images.githubusercontent.com/98992741/153798121-9760fa83-990e-42c8-9417-5eff9238930c.png">

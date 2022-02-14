@@ -7,6 +7,5 @@
 # Story Board Use Case Flow
 <img width="918" alt="截屏2022-02-13 21 02 01" src="https://user-images.githubusercontent.com/98992741/153798121-9760fa83-990e-42c8-9417-5eff9238930c.png">
 <img width="833" alt="截屏2022-02-13 下午9 46 28" src="https://user-images.githubusercontent.com/99000815/153801724-ec78a5e2-1f49-4849-bbd0-1d64d05b2a0f.png">
-![3](https://user-images.githubusercontent.com/59891813/153801833-876a58af-e5e1-4327-904e-03e0924ff31f.png)
-![4](https://user-images.githubusercontent.com/59891813/153802080-048b20d0-9e75-47d4-87bf-626daf9c2755.png)
+
 

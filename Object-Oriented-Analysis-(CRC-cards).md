@@ -29,8 +29,9 @@
 | ------- | ----------- |
 | __Responsibilities__ | __Collaborators__ | 
 | Has a score | Player |
-| May has a geolocation |  |
-| May has a photo|  |
+| May has a geolocation | Owner |
+| May has a photo |  |
+| Can be deleted by owner |  |
 
 | Class Name | LoginQRCode |
 | ------- | ----------- |

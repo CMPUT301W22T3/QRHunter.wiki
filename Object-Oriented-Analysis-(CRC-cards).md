@@ -1,5 +1,7 @@
 # Part 2 - Object-Oriented Analysis(CRC cards)
 
+------------------Scroll down for final version-----------------
+
 | Class Name | Player |
 | ------- | ----------- |
 | __Responsibilities__ | __Collaborators__ | 

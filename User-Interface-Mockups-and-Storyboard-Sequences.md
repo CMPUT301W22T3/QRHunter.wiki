@@ -16,6 +16,6 @@
 
 <br/>
 <br/>
-Here is the UI link: 
+Here is the UI link: <br/>
 https://www.figma.com/file/0KddgvjgzDojqObEauCzAf/cmput301-proj-pt2?node-id=0%3A1
 

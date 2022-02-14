@@ -2,9 +2,9 @@
 ## Player
 | User Story ID | User Story Description | Story Points | Risk Level |
 | :-------: | ----------- | :-------: |:-------: |
-| US 01.01.01 | As a player, I want to add new QR codes to my account, so that I can get more scores. | 2 | low |
+| US 01.01.01 | As a player, I want to add new QR codes to my account, so that I can get more scores. | 3 | low |
 | US 01.02.01 | As a player, I want to see what QR codes I have added to my account, so that I would not add them again.   | 4 | low |
-| US 01.03.01 | As a player, I want to remove QR codes from my account, so that I can delete them When I do not want them.  | 2 | low |
+| US 01.03.01 | As a player, I want to remove QR codes from my account, so that I can delete them When I do not want them.  | 3 | low |
 | US 01.04.01 | As a player, I want to see my highest and lowest scoring QR codes, so that I can compete with other players for the highest-scoring QR code.  | 4 | low |
 | US 01.05.01 | As a player, I want to see the sum of scores of QR codes that I have scanned, so that I can compete with other players for the highest sum of scores. | 4 | low |
 | US 01.06.01 | As a player, I want to see the total number of QR codes that I have scanned, so that I can know more about my game. | 4 | low |

@@ -57,9 +57,22 @@
 | Delete players | Player |
 | See database | ...... |
 
-| Class Name |  |
+| Class Name | Privacy |
 | ------- | ----------- |
 | __Responsibilities__ | __Collaborators__ |
-| ... | ...... |
+| KillQRInfo | Player |
+| BanGeolocation | GameQRCode |
 
+| Class Name | Scoring |
+| ------- | ----------- |
+| __Responsibilities__ | __Collaborators__ |
+| Game Wide High Rank | GameStatus |
+| Player Unique QR Score | GameStatus |
+| Player Total # QR Scanned Rank | GameStatus |
+| Player Total Scores Rank | GameStatus |
 
+| Class Name | ... |
+| ------- | ----------- |
+| __Responsibilities__ | __Collaborators__ |
+| ... | ... |
+| ... | ... |

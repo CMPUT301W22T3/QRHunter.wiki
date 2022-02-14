@@ -6,8 +6,9 @@
 | Add QR codes | GameQRCode |
 | Remove QR codes | LoginQRCode |
 | Has Player Profile | PlayerProfile |
-| See QR codes that added |  |
+| See QR codes that added | Owner |
 | See other player’s profiles |  |
+| Can be deleted by owner |  |
 
 | Class Name | GameStatus|
 | ------- | ----------- |

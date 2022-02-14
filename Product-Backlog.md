@@ -8,7 +8,7 @@
 | US 01.04.01 | As a player, I want to see my highest and lowest scoring QR codes, so that I can compete with other players for the highest-scoring QR code.  | 4 | low |
 | US 01.05.01 | As a player, I want to see the sum of scores of QR codes that I have scanned, so that I can compete with other players for the highest sum of scores. | 4 | low |
 | US 01.06.01 | As a player, I want to see the total number of QR codes that I have scanned, so that I can know more about my game. | 4 | low |
-| US 01.07.01 | As a player, I want to see other players’ profiles, so that I can compare other players with me.  | 7 | high |  
+| US 01.07.01 | As a player, I want to see other players’ profiles, so that I can compare other players with me.  | 6 | high |  
 
 ## Game QR Codes
 | User Story ID | User Story Description | Story Points | Risk Level |

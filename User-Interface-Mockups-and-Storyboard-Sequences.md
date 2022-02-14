@@ -1,5 +1,6 @@
 # Story Board Screen Descriptions
 <img width="1144" alt="截屏2022-02-13 20 29 08" src="https://user-images.githubusercontent.com/98992741/153795390-3f391ed5-4a71-43f0-8544-ad560111f8ce.png">
-![IMG_F848B4260E96-1](https://user-images.githubusercontent.com/98992741/153795737-10abc4d7-56c4-45b1-9deb-dbdf10178c80.jpeg)
-
+<img width="1126" alt="截屏2022-02-13 20 35 54" src="https://user-images.githubusercontent.com/98992741/153796078-e5921a49-19c6-4557-ad81-2e4e830e0853.png">
+<img width="1087" alt="截屏2022-02-13 20 36 22" src="https://user-images.githubusercontent.com/98992741/153796085-75d5dae0-9cba-4855-93a4-b1e2c75418ae.png">
+<img width="1087" alt="截屏2022-02-13 20 36 46" src="https://user-images.githubusercontent.com/98992741/153796089-e2d7fc99-8c82-455f-bda9-79db844d8e82.png">
 # Story Board Use Case Flows

@@ -14,7 +14,7 @@
 <img width="918" alt="2022-02-13" src="https://user-images.githubusercontent.com/59891813/153802337-7e942626-2c1a-479f-9892-290dfccf6991.PNG">
 <img width="918" alt="截屏2022-02-13 下午9 46 28" src="https://user-images.githubusercontent.com/99000815/153801724-ec78a5e2-1f49-4849-bbd0-1d64d05b2a0f.png">
 
-/>
-/>
+<br/>
+<br/>
 Here is the UI link: https://www.figma.com/file/0KddgvjgzDojqObEauCzAf/cmput301-proj-pt2?node-id=0%3A1
 

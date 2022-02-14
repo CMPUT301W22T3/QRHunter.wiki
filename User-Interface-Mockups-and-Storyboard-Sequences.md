@@ -1,8 +1,12 @@
 # Story Board Screen Descriptions
-<img width="1144" alt="截屏2022-02-13 20 29 08" src="https://user-images.githubusercontent.com/98992741/153795390-3f391ed5-4a71-43f0-8544-ad560111f8ce.png">
-<img width="1126" alt="截屏2022-02-13 20 35 54" src="https://user-images.githubusercontent.com/98992741/153796078-e5921a49-19c6-4557-ad81-2e4e830e0853.png">
-<img width="1087" alt="截屏2022-02-13 20 36 22" src="https://user-images.githubusercontent.com/98992741/153796085-75d5dae0-9cba-4855-93a4-b1e2c75418ae.png">
-<img width="1087" alt="截屏2022-02-13 20 38 02" src="https://user-images.githubusercontent.com/98992741/153796168-9a22666c-a772-4e09-90d5-c54740077278.png">
+
+<img width="1134" alt="input1" src="https://user-images.githubusercontent.com/77744260/153816532-1ba32f75-c1b8-41a8-a820-fc0f454e439f.png">
+<img width="1094" alt="input2" src="https://user-images.githubusercontent.com/77744260/153816584-a0ada23f-7986-4b05-ae89-589bf49f5da2.png">
+<img width="1056" alt="input3" src="https://user-images.githubusercontent.com/77744260/153816607-d8fd95a0-4f62-4e25-bd9c-e9552dd7d079.png">
+<img width="1051" alt="input4" src="https://user-images.githubusercontent.com/77744260/153816618-7eb320e4-3a94-4dfd-9328-8ed5a5051673.png">
+<img width="1062" alt="input5" src="https://user-images.githubusercontent.com/77744260/153816628-ca5a3017-79aa-46b4-8d7e-924691c468db.png">
+<img width="1062" alt="input6" src="https://user-images.githubusercontent.com/77744260/153816706-da1eba36-5a13-4ea3-8d2d-10a2d7ec6ec2.png">
+<img width="819" alt="13" src="https://user-images.githubusercontent.com/77744260/153816649-371d15ed-3243-4ddd-8c46-0a323c090dc6.png">
 
 # Story Board Use Case Flow
 <img width="918" alt="截屏2022-02-13 21 02 01" src="https://user-images.githubusercontent.com/98992741/153798121-9760fa83-990e-42c8-9417-5eff9238930c.png">

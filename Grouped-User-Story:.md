@@ -39,5 +39,5 @@ Note: After entering the correct username and password, redirect to the gallery 
 -----------------
 -----------------
 
-## Owner Section: 9.1, 9.2, 9.3
+## 7. Owner Section: 9.1, 9.2, 9.3
 

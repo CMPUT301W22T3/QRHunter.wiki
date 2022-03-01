@@ -14,6 +14,6 @@
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T3/QRHunter/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Object-Oriented Analysis (CRC cards)](https://github.com/CMPUT301W22T3/QRHunter/wiki/Object-Oriented-Analysis-(CRC-cards))
 
-## Grouped User Story:  
-
+## Grouped User Story:
+* [Grouped-User-Story](https://github.com/CMPUT301W22T3/QRHunter/wiki/Grouped-User-Story:)
 

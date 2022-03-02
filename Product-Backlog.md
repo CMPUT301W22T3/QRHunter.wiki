@@ -17,7 +17,7 @@
 | US 02.02.01  | As a player, I want to be able to comment on QR codes, so that I can describe the QR codes that I have. | 5 | low |
 | US 02.03.01  | As a player, I want to be able to browse QR codes that I own, so that I would not add them again.   | 3 | low |
 | US 02.04.01  | As a player, I want to be able to browse QR codes that other players have scanned, so that I can know more information about other players. | 6 | medium |
-| US 02.05.01  | As a player, I want to see that other players have scanned the same QR code, so that I can know the rarity of this QR code。  | 5 | medium |
+| US 02.05.01  | As a player, I want to see that other players have scanned the same QR code, so that I can know the rarity of this QR code.  | 5 | medium |
 
 ## Player QR Codes
 | User Story ID | User Story Description | Story Points | Risk Level |

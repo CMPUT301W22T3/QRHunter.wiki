@@ -17,6 +17,7 @@
 ## Grouped User Story:
 * [Grouped User Story](https://github.com/CMPUT301W22T3/QRHunter/wiki/Grouped-User-Story:)
 
-### [UI link:](https://www.figma.com/file/0KddgvjgzDojqObEauCzAf/cmput301-proj-pt2?node-id=0%3A1)
+### UI link:
+[https://www.figma.com/file/0KddgvjgzDojqObEauCzAf/cmput301-proj-pt2?node-id=0%3A1](https://www.figma.com/file/0KddgvjgzDojqObEauCzAf/cmput301-proj-pt2?node-id=0%3A1)
 
 

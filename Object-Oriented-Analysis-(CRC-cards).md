@@ -97,6 +97,7 @@
 | Browse own QR codes | location |
 | Browse other's own QR codes | searching |
 | Check player's same QR scanned | 
+| Limited image size | firestore |
 
 | Class Name | playerQRCodes |
 | ------- | ----------- |
@@ -140,6 +141,5 @@
 | Class Name | owner |
 | ------- | ----------- |
 | __Responsibilities__ | __Collaborators__ |
-| Limited image size | gameQRCodes |
 | Delete QR code | player |
 | Delete players| playerProfile |

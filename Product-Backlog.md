@@ -13,7 +13,6 @@
 ## Game QR Codes
 | User Story ID | User Story Description | Story Points | Risk Level |
 | :-------:  | ----------- | :-------: | :-------: |
-| US 02.01.01  | As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object, so that other players also can know there is a QR code. | 8 | high |
 | US 02.02.01  | As a player, I want to be able to comment on QR codes, so that I can describe the QR codes that I have. | 5 | low |
 | US 02.03.01  | As a player, I want to be able to browse QR codes that I own, so that I would not add them again.   | 3 | low |
 | US 02.04.01  | As a player, I want to be able to browse QR codes that other players have scanned, so that I can know more information about other players. | 6 | medium |

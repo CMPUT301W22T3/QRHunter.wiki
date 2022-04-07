@@ -4,7 +4,6 @@
 | ----------- | ----------- |
 | Feiyang Chen | feiyang2 |
 | Ming Ye      | mye2     |
-| Shiwei Mao   | shiwei   |
 | Wenxin Li    | wenxin6  |
 | James Zhang  | yuanhui  |
 | Zhixuan Liu  | zhixuan1 |
